@@ -2,6 +2,30 @@ dmenu - dynamic menu
 ====================
 dmenu is an efficient dynamic menu for X.
 
+This is a build by @faustzero1 (https://faustzero.one): upstream dmenu 5.4
+(up to commit bfb0716) with the FaustZero.One look.
+
+
+Changes from upstream
+---------------------
+Look (config.h):
+- near-black background (#0a0a0a), warm grey text (#e8e6e1)
+- one red accent (#ff0011) for the selected item
+- items already picked with Ctrl+Return are grey (#a09c95) instead of cyan
+- JetBrains Mono, size 10
+
+Build:
+- config.h is tracked, config.def.h stays as upstream ships it
+
+Not changed: the key bindings and all of the C code. No patches.
+
+For the full history: git log --author=faustzero
+
+
+Runtime dependencies
+--------------------
+- JetBrains Mono
+
 
 Requirements
 ------------
