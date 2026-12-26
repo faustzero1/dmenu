@@ -9,9 +9,9 @@ static const char *fonts[] = {
 static const char *prompt      = NULL;      /* -p  option; prompt to the left of input field */
 static const char *colors[SchemeLast][2] = {
 	/*     fg         bg       */
-	[SchemeNorm] = { "#eeeeee", "#000000" },  /* fg on void */
-	[SchemeSel] = { "#000000", "#ff0011" },   /* on-red on faust-red */
-	[SchemeOut] = { "#000000", "#00ffff" },
+	[SchemeNorm] = { "#e8e6e1", "#0a0a0a" },  /* fg on void */
+	[SchemeSel] = { "#0a0a0a", "#ff0011" },   /* on-red on faust-red */
+	[SchemeOut] = { "#0a0a0a", "#a09c95" },
 };
 /* -l option; if nonzero, dmenu uses vertical list with given number of lines */
 static unsigned int lines      = 0;
